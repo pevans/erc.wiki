@@ -12,3 +12,5 @@ The use of the term "text page" is unfortunately a confusing one, although it is
 # Fonts
 
 Some kind soul out there has produced [TrueType fonts](http://www.kreativekorp.com/software/fonts/apple2.shtml) of the Apple 40-column and 80-column character sets. While that is awesome, those fonts would be difficult to use in an application that requires pixel-perfect accuracy. Because of that, we must use our own bitmapped font.
+
+The Apple II uses essentially two character sets that emulate. The first is essentially [Latin-1](https://en.wikipedia.org/wiki/ISO/IEC_8859-1); the other is called, er, well, it's called [MouseText](https://en.wikipedia.org/wiki/MouseText).
