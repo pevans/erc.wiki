@@ -1,3 +1,10 @@
-Apple II text mode is one in which all data in the text pages 1 and 2 (memory addresses $0400-$07FF and $0800-$0BFF, respectively) are treated as character entries on a set of rows and columns. In 40-column text mode, only one page is used at a time; in 80-column text mode, both are used together.
+Apple II text mode is one in which all data in the text pages 1 and 2 are treated as character entries on a set of rows and columns. In 40-column text mode, only one page is used at a time; in 80-column text mode, both are used together.
 
-(It should be noted that these "pages", which at 1k are 4x larger than a traditional page of memory would be considered, are also used by [[Apple II LoRes Mode]].)
+# Memory Addresses
+
+The use of the term "text page" is unfortunately a confusing one, although it is consistent with documentation that Apple provided in the IIe Technical Reference. These pages are not traditional memory pages; each text page is 1 kilobyte, or 4 times larger than a traditional memory page would be. You can find the addresses in memory for the pages below.
+
+| Page | Start | End |
+| --- | --- | --- |
+| Page 1 | $0400 | $07FF |
+| Page 2 | $0800 | $0BFF |
