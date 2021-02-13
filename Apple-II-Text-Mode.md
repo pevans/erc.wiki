@@ -8,3 +8,7 @@ The use of the term "text page" is unfortunately a confusing one, although it is
 | --- | --- | --- |
 | Page 1 | $0400 | $07FF |
 | Page 2 | $0800 | $0BFF |
+
+# Fonts
+
+Some kind soul out there has produced [TrueType fonts](http://www.kreativekorp.com/software/fonts/apple2.shtml) of the Apple 40-column and 80-column character sets. While that is awesome, those fonts would be difficult to use in an application that requires pixel-perfect accuracy. Because of that, we must use our own bitmapped font.
